@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { @apply bg-white font-sans text-[#222]; }
+
+@keyframes heroRise { from { opacity: 0; transform: translateY(24px); letter-spacing: .08em; } to { opacity: 1; transform: none; } }
+.hero-rise { animation: heroRise 1s cubic-bezier(.16,1,.3,1) both; }
+
+/* Legal pages and blog posts, styled like the current site */
+.prose-site p { margin: 0 0 1.6em; }
+.prose-site ul { margin: 0 0 1.6em 1.6em; list-style: disc; }
+.prose-site li { margin: .35em 0; }
+.prose-site strong { font-weight: 700; }
+.prose-site a { color: #1a0dab; }
+.prose-site a:hover { text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
