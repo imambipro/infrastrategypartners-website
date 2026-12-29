@@ -14,7 +14,7 @@ const config: Config = {
         brand: { green: "#1E5A2E", leaf: "#5DB246", red: "#C0392B" },
       },
       fontFamily: {
-        sans: ['"Helvetica Neue"', "Arial", "Helvetica", "system-ui", "sans-serif"],
+        sans: ["Arial", "Helvetica", '"Helvetica Neue"', "system-ui", "sans-serif"],
         roboto: ["Roboto", '"Helvetica Neue"', "Arial", "sans-serif"],
       },
       boxShadow: {

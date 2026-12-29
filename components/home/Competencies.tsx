@@ -25,9 +25,9 @@ export function Competencies() {
         <div className="relative mx-auto mt-14 grid max-w-[930px] gap-8 md:grid-cols-2 md:gap-x-[30px] md:gap-y-0">
           <motion.span className="absolute left-1/2 top-2 hidden w-px origin-top bg-black/25 md:block" style={{ height: "calc(100% - 10px)" }}
             initial={{ scaleY: 0 }} whileInView={{ scaleY: 1 }} viewport={{ once: true }} transition={{ duration: 1.6, ease: "easeInOut" }} aria-hidden />
-          <ul className="space-y-8 md:space-y-[34px]">
+          <ul className="space-y-8 md:space-y-0">
             {left.map((c, n) => (
-              <Reveal as="li" key={c.title} delay={n * 0.12} className="group flex items-start gap-5 md:flex-row-reverse md:text-right">
+              <Reveal as="li" key={c.title} delay={n * 0.12} className="group flex items-start gap-5 md:min-h-[104px] md:flex-row-reverse md:text-right">
                 <span className="md:-mr-[34px] md:mt-1"><Diamond name={c.icon} /></span>
                 <div className="md:pr-5">
                   <h3 className="text-[19px] text-black transition group-hover:text-brand-green">{c.title}</h3>
@@ -36,9 +36,9 @@ export function Competencies() {
               </Reveal>
             ))}
           </ul>
-          <ul className="space-y-8 md:mt-[52px] md:space-y-[34px]">
+          <ul className="space-y-8 md:mt-[52px] md:space-y-0">
             {right.map((c, n) => (
-              <Reveal as="li" key={c.title} delay={0.06 + n * 0.12} className="group flex items-start gap-5">
+              <Reveal as="li" key={c.title} delay={0.06 + n * 0.12} className="group flex items-start gap-5 md:min-h-[104px]">
                 <span className="md:-ml-[34px] md:mt-1"><Diamond name={c.icon} /></span>
                 <div className="md:pl-1">
                   <h3 className="text-[19px] text-black transition group-hover:text-brand-green">{c.title}</h3>
