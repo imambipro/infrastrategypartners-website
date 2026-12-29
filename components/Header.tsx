@@ -74,7 +74,7 @@ export function Header() {
               ))}
             </ul>
           </nav>
-          <span className="text-sm uppercase tracking-[0.2em] text-white/70 md:hidden">Menu</span>
+          <button onClick={() => setOpen(true)} className="flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-white md:hidden"><Menu className="h-5 w-5" /> Menu</button>
           <button onClick={subscribe} className="border border-white px-6 py-[9px] text-[13px] uppercase text-white transition duration-300 hover:bg-white hover:text-black lg:mr-[110px]">subscribe</button>
         </div>
       </div>
