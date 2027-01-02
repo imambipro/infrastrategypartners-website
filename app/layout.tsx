@@ -1,8 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import { SubscribeProvider } from "@/components/Subscribe";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { site } from "@/lib/site";
 import { media } from "@/lib/media";
@@ -20,12 +17,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:bg-black focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
-        <SubscribeProvider>
-          <SmoothScroll />
-          <Header />
-          <main id="content">{children}</main>
-          <Footer />
-        </SubscribeProvider>
+        <SmoothScroll />
+        {children}
       </body>
     </html>
   );

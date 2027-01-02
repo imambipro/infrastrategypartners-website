@@ -22,3 +22,7 @@ The subscribe popup is built but not connected, because a static site needs a fo
 ## Content
 
 The text is copied exactly as it is on the live site, including the "0 +" counters, the footer name, the menu items that link nowhere, and the placeholder testimonials and success-story text.
+
+## Option 2
+
+A second design for the client to compare, at `/option-2/` on the same preview. It uses exactly the same text (from `lib/site.ts` and `content/`), the logo and brand greens, with a new layout: full-screen photo slideshow, glass cards, parallax photos and richer scroll animations. Its code is in `app/option-2/` and `components/v2/`.
