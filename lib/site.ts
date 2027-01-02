@@ -25,14 +25,13 @@ export const nav: NavItem[] = [
   { label: "Contact Us", href: "/contact-us/" },
 ];
 
-// Background photos used as CSS backgrounds on the live site. Empty values fall back to a
-// matching colour until the original files are copied in.
+// Background photos the client sent (Jan 2027), kept in public/images/.
 export const backgrounds = {
-  heroSlides: ["", "", ""] as string[],
-  ourServices: "",
-  quote: "",
-  servicesHero: "",
-  contactHero: "",
+  heroSlides: ["/images/hero-1.jpg", "/images/hero-2.jpg", "/images/hero-3.jpg"] as string[],
+  ourServices: "/images/our-services.jpg",
+  quote: "/images/footer-strip.jpg",
+  servicesHero: "/images/services-banner.jpg",
+  contactHero: "/images/contact-banner.jpg",
 };
 
 export type IconName =

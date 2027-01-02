@@ -4,6 +4,7 @@ export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export function media(path: string): string {
   if (!path) return "";
   if (/^https?:\/\//.test(path)) return path;
+  if (path.startsWith("/")) return `${basePath}${path}`; // files kept in public/
   return `${basePath}/media/${path.replace(/^\/+/, "")}`;
 }
 
