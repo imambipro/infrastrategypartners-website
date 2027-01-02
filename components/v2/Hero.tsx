@@ -30,14 +30,14 @@ export function V2Hero() {
       <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/70 to-ink/10" aria-hidden />
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" aria-hidden />
 
-      <motion.div style={{ opacity: fade }} className="container relative flex h-full flex-col justify-center pt-24">
+      <motion.div style={{ opacity: fade }} className="container relative flex h-full flex-col justify-center pb-24 pt-32">
         <AnimatePresence mode="wait">
-          <motion.div key={i} className="max-w-[820px]" exit={{ opacity: 0, y: -20, transition: { duration: 0.35 } }}>
+          <motion.div key={i} className={s.title.length > 50 ? "max-w-[900px]" : "max-w-[820px]"} exit={{ opacity: 0, y: -20, transition: { duration: 0.35 } }}>
             <motion.span className="mb-6 inline-flex items-center gap-3 font-display text-sm font-semibold tracking-[0.3em] text-leaf-300"
               initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
               <span className="h-px w-10 bg-leaf-400" /> 0{i + 1} / 0{heroSlides.length}
             </motion.span>
-            <h2 className="font-display text-[40px] font-bold leading-[1.05] tracking-tight sm:text-[64px] lg:text-[76px]">
+            <h2 className={`font-display font-bold leading-[1.06] tracking-tight ${s.title.length > 50 ? "text-[32px] sm:text-[46px] lg:text-[54px]" : "text-[40px] sm:text-[64px] lg:text-[76px]"}`}>
               {words.map((w, n) => (
                 <span key={n} className="inline-block overflow-hidden pb-1 align-bottom">
                   <motion.span className="inline-block" initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.8, delay: 0.1 + n * 0.05, ease: [0.16, 1, 0.3, 1] }}>
